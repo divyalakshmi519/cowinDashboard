@@ -1,0 +1,12 @@
+.chart-container {
+  background-color: #1c1c2b;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+.chart-heading {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
